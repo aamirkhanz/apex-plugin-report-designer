@@ -1,5 +1,5 @@
 /*
- * Report Designer region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Report Designer region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.reportDesigner.init( regionId ) is called by the render procedure. It reads the settings and the template
  * list from #<regionId>_report_cfg, loads the region's data with AJAX (DATA) and builds the designer (or, in Report
@@ -515,7 +515,7 @@
             defaultStyle: { fontSize: fs, color: text, lineHeight: 1.15 },
             // a heading near the bottom of a page moves to the next page, with what follows it
             pageBreakBefore: node => !!node.headlineLevel && node.startPosition && node.startPosition.verticalRatio > 0.82,
-            info: { title: doc.name || "Report", creator: "Report Designer by TechRevX" }
+            info: { title: doc.name || "Report", creator: "Report Designer by Aamir Sohail" }
         };
         if ( hasHeader ) {
             const left = resolveText( h.left, doc ), right = resolveText( h.right, doc );
@@ -674,7 +674,7 @@
             section.footers = { default: new D.Footer( { children: [ bar( ft.left, ft.right, { left: o, right: o } ) ] } ) };
         }
         const document = new D.Document( {
-            creator: "Report Designer by TechRevX",
+            creator: "Report Designer by Aamir Sohail",
             title: doc.name || "Report",
             styles: { default: { document: { run: { font: "Calibri", size: fs * 2, color: c.text }, paragraph: { spacing: { after: 0, line: 264 } } } } },
             sections: [ section ]
@@ -807,7 +807,7 @@
     async function toXlsx( model, ExcelJS ) {
         const t = model.tpl, wb = new ExcelJS.Workbook(), m = +t.page.margin || 40, fs = +t.style.fontSize || 10;
         const accent = "FF" + hex6( t.style.accent, "0F766E" ), text = "FF" + hex6( t.style.text ), muted = "FF" + hex6( MUTED );
-        wb.creator = "Report Designer by TechRevX";
+        wb.creator = "Report Designer by Aamir Sohail";
         wb.created = new Date();
         const doc = model.doc, used = {};
         const hf = s => pageTokens( resolveText( s, doc ).replace( /&/g, "&&" ), "&P", "&N" );

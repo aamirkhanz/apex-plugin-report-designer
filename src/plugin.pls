@@ -1,4 +1,4 @@
--- Report Designer region plug-in (TechRevX, www.techrevx.com)
+-- Report Designer region plug-in (Aamir Sohail)
 -- render: writes the designer container and a JSON block with the settings and the template list, then calls
 --         techrevx.reportDesigner.init (report-designer.js). The report data is loaded with AJAX (DATA).
 -- ajax:   x01 = DATA    rows of the region source: { columns: [ { name, type } ], rows: [ [ ... ] ], truncated }

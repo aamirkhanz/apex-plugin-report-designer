@@ -1,5 +1,5 @@
 /*
- * Report Designer region plug-in (TechRevX)
+ * Report Designer region plug-in (Aamir Sohail)
  * The designer's colors come from Universal Theme variables, so it follows light and dark theme styles.
  * The page preview is always white paper with the template's own colors (--rd-*).
  * Dialogs are moved to <body> (outside the page's form), so they get the same variables.
